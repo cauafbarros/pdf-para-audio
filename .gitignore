@@ -1,0 +1,26 @@
+# Ambiente virtual e caches Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Cache temporário de chunks TTS
+.cache_pdf_audio/
+
+# Arquivos pessoais de entrada e saída (mantém apenas as pastas)
+pdf/*
+!pdf/.gitkeep
+pdf-audio/*
+!pdf-audio/.gitkeep
+
+# Artefatos gerados nos exemplos
+exemplos/*.pdf
+exemplos/*.mp3
+exemplos/*.txt
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db

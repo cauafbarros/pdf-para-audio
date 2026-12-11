@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-para-audio"
+version = "0.1.0"
+description = "Converte documentos PDF em arquivos de áudio MP3 com leitura natural."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pymupdf>=1.24.0",
+    "pypdf>=4.0.0",
+    "edge-tts>=6.1.0",
+    "imageio-ffmpeg>=0.5.0",
+    "mutagen>=1.47.0",
+    "rich>=13.0.0",
+]
+
+[project.scripts]
+pdf-para-audio = "pdf_para_audio.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
