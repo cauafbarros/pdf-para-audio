@@ -12,14 +12,15 @@ Protótipo funcional que converte documentos `.pdf` em arquivos de áudio `.mp3`
 ## Como usar (Modo Rápido — Recomendado)
 
 1. Coloque um ou mais arquivos `.pdf` dentro da pasta `pdf/`.
-2. Execute o script na raiz do projeto (Git Bash / WSL / Linux):
+2. **No Windows (mais fácil):** dê **duplo clique** em `executar.bat` na raiz do projeto.
+   - Ou, via terminal (Git Bash / WSL / Linux):
 
 ```bash
 cd pdf-para-audio
 bash executar.bash
 ```
 
-O `executar.bash` prepara automaticamente o ambiente (`.venv` e dependências, se ainda não existirem), lê todos os PDFs em `pdf/`, salva os áudios em `pdf-audio/` com o **mesmo nome de arquivo** trocando apenas para `.mp3` e **move o `.pdf` original** para `pdf-audio/` ao concluir cada conversão.
+Tanto o `executar.bat` quanto o `executar.bash` preparam automaticamente o ambiente (`.venv` e dependências, se ainda não existirem), leem todos os PDFs em `pdf/`, salvam os áudios em `pdf-audio/` com o **mesmo nome de arquivo** trocando apenas para `.mp3` e **movem o `.pdf` original** para `pdf-audio/` ao concluir cada conversão.
 
 Opções extras que também funcionam direto no `executar.bash`:
 ```bash

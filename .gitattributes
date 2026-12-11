@@ -1,3 +1,4 @@
-# Mantém scripts bash sempre com quebra de linha LF mesmo no Windows
+# Mantém scripts bash sempre com quebra de linha LF e batch com CRLF
 *.bash text eol=lf
 *.sh text eol=lf
+*.bat text eol=crlf
