@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import asyncio
 from pathlib import Path
+import shutil
 import sys
 
 ROOT = Path(__file__).resolve().parent
@@ -151,6 +152,14 @@ async def process_folder(args: argparse.Namespace, console: Console) -> int:
                 f"[green]OK:[/green] salvo em [bold]{res.output_mp3}[/bold] "
                 f"({mins}m {secs:02d}s | {res.file_size_bytes / 1024:.1f} KB)"
             )
+
+            out_pdf = output_dir / rel
+            out_pdf.parent.mkdir(parents=True, exist_ok=True)
+            if out_pdf.exists():
+                out_pdf.unlink()
+            shutil.move(str(pdf_file), str(out_pdf))
+            console.print(f"[dim]PDF movido para: {out_pdf}[/dim]")
+
             converted += 1
         except Exception as exc:  # noqa: BLE001
             console.print(f"[bold red]Falha em {rel}:[/bold red] {exc}")

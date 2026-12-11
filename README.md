@@ -19,7 +19,7 @@ cd pdf-para-audio
 bash executar.bash
 ```
 
-O `executar.bash` prepara automaticamente o ambiente (`.venv` e dependências, se ainda não existirem), lê todos os PDFs em `pdf/` e salva os áudios em `pdf-audio/` com o **mesmo nome de arquivo** trocando apenas para `.mp3`.
+O `executar.bash` prepara automaticamente o ambiente (`.venv` e dependências, se ainda não existirem), lê todos os PDFs em `pdf/`, salva os áudios em `pdf-audio/` com o **mesmo nome de arquivo** trocando apenas para `.mp3` e **move o `.pdf` original** para `pdf-audio/` ao concluir cada conversão.
 
 Opções extras que também funcionam direto no `executar.bash`:
 ```bash
